@@ -80,7 +80,7 @@ Our proposed **CNN–GRU fusion model** achieves **99.4% accuracy**, **99% F1-sc
 - **Precision–Recall Curve**
 
 <p align="center">
-  <img src="results_sample.png" width="700" alt="Training and Evaluation Visuals">
+  <img src="plots/training_evaluation.png" width="700" alt="Training and Evaluation Visuals">
 </p>
 
 ---
